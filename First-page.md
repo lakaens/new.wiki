@@ -1,1 +1,1 @@
-![](https://images4.alphacoders.com/761/761076.png) Welcome to the new wiki!
+![](https://www.google.es/search?q=goku+ssjss&source=lnms&tbm=isch&sa=X&ved=0ahUKEwipkOfivajSAhVJuhQKHZDED7gQ_AUICCgB&biw=1600&bih=794#tbm=isch&q=vegetto+blue+jpg&imgrc=WGiqXlaNuTAciM:) Welcome to the new wiki!
