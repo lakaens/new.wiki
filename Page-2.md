@@ -1,1 +1,1 @@
-Click aqui para ir a la primera pagina: https://github.com/lakaens/new/wiki/Page-1/_edit
+Click aqui para ir a la primera pagina: https://github.com/lakaens/new/wiki/Page-1
