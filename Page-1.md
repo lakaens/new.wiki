@@ -1,1 +1,0 @@
-Click aqui per a la segona pagina: 
