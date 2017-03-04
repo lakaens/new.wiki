@@ -1,7 +1,7 @@
-**Grandpa’s Flip-Flop Project 1: Gun.Smoke**
-***
 ![](https://github.com/lakaens/new/blob/master/Grandpa's%20flip-flop%20logo.jpg)
 
+**Grandpa’s Flip-Flop Project 1: Gun.Smoke**
+***
 
 Gunsmoke:
  ![](http://cdn.foroarcade.com/2016/01/Arcade-Game-Gun.Smoke_.jpg)
