@@ -15,16 +15,21 @@ The playable character can find some power ups and items that help to advance in
  
 
 
-Members
+**Members**
+
 Albert Cayuela’s Github account and responsibility.
+
 •	Management.
 •	Github: AlbertCayuela.
 Eric Navarro’s Github account and responsability.
+
 •	Deliveries.
 •	Github: lakaens.
 Marc Tarrés Github account and responsibility.
+
 •	Code.
 •	Github: MAtaur00.
 Ricard Pinzon Github account and responsibility.
+
 •	Art.
 •	Github: pinzon25.
